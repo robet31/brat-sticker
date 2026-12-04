@@ -1,1 +1,1 @@
-refactor: clean up redundant logic in handler - 2026-11-28
+perf: optimize database query execution - 2026-12-04
